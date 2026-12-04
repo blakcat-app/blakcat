@@ -31,37 +31,42 @@ tracker and release channel.
 
 ## Why Blakcat
 
-- 🔒 **Always secure.** Café, hotel, and airport Wi-Fi all become safe to use. Your traffic is encrypted the whole way — nobody in between can see where you go.
+- 🔒 **Always secure.** Café, hotel, and airport Wi-Fi all become safe to use. Your traffic is encrypted the whole way — nobody in between can see where you go. IPv4 and IPv6 are both encrypted — no IPv6 leaks.
 - 🌍 **Go anywhere.** Our own nodes cover every major region. Search, video, social, and developer services work out of the box, with no per-site setup to fiddle with.
 - 🧭 **Smart routing.** Local sites go direct, everything else goes through the encrypted tunnel — decided for you. Speed or privacy isn't a trade-off, and you pick which regions stay direct.
+- ⚡ **Faster and smoother.** Voice and video calls, streaming and games take their own low-latency path — voices arrive sooner and video stutters less. Native QUIC and HTTP/3 support, so YouTube and other QUIC sites take the low-latency path too.
 - 🔄 **Always on.** Dropped connections retry themselves, the tunnel comes back after your device wakes, and a failing node is swapped for a healthy one. Leave it running in the background and you're protected without opening the app.
 - 📱 **One experience everywhere.** The same core on every platform, one account for all your devices, and nothing to relearn when you switch machines.
+- 🆓 **Free servers, here to stay.** A free account is all it takes, with the same full encryption as paid servers. Upgrade anytime for more servers and devices.
 
 ## Download
 
-| Platform | |
-|----------|---|
-| iOS | [Download from TestFlight](https://testflight.apple.com/join/MmwGuvRH) (beta) |
-| Android | [Download APK](https://blakcat.app/download/file/android) |
-| Windows | [Download installer](https://blakcat.app/download/file/win) |
-| macOS | Coming soon |
+| Platform | | Requires |
+|----------|---|----------|
+| iOS | [Download from TestFlight](https://testflight.apple.com/join/MmwGuvRH) | iOS 16 or later |
+| Android | [Download APK](https://blakcat.app/download/file/android) | Android 9 or later |
+| Android TV | [Download APK](https://blakcat.app/download/file/android) | TVs and boxes on Android 9 or later |
+| Windows | [Download installer](https://blakcat.app/download/file/win) | Windows 10 or later |
+| macOS | [Download from TestFlight](https://testflight.apple.com/join/rkVCx2KB) | macOS 13 or later, Apple silicon (M1 or later) |
+
+Installers are also attached to [Releases](../../releases). The [download page](https://blakcat.app/download) has install guides.
 
 ## Feedback
 
 **This issue tracker is for bugs** — crashes, a frozen UI, connected but no
 traffic, no reconnect after sleep. For help using Blakcat (installing, account,
-subscription, slow speeds) Telegram or email will answer you much faster.
+subscription, slow speeds) the in-app support chat will answer you much faster.
 
 | | |
 |---|---|
 | [Report a bug](../../issues/new/choose) | Reproducible problems. Include version and platform |
-| [@blakcat_support](https://t.me/blakcat_support) | **Usage questions and support** |
+| In-app support chat | **Usage questions and support** — Account → Support → Chat with us. Screenshots and logs can be sent there |
 | support@blakcat.app | Same, by email |
 | [Discussions](../../discussions) | Feature requests, product discussion |
-| [@blakcat_app](https://t.me/blakcat_app) | Announcements |
+| [@blakcat_app](https://t.me/blakcat_app) | Announcements and outage notices |
 
 > ⚠️ Issues are public. **Do not paste logs containing node addresses, IPs,
-> accounts or keys** — send those by Telegram or email instead.
+> accounts or keys** — send those through the in-app support chat or by email instead.
 > For security vulnerabilities see [SECURITY.md](SECURITY.md).
 
 ## Credits

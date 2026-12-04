@@ -19,8 +19,10 @@ body:
         某个节点每次都连不上而其他正常、智能分流判断错误、崩溃或界面卡死。
 
         不算 / No: 登录不上、订阅到期、设备数满了、速度慢、某个网站打不开、
-        单个节点临时故障、不知道怎么安装 —— 这些请走
-        [Telegram](https://t.me/blakcat_support) 或 support@blakcat.app，会快很多。
+        单个节点临时故障、不知道怎么安装 —— 这些请在 App 里找在线客服
+        （账号 → 联系客服 → 在线客服）或发邮件到 support@blakcat.app，会快很多。
+        For these, use the in-app support chat (Account → Support → Chat with us)
+        or support@blakcat.app — much faster.
 
         ---
 
@@ -28,11 +30,11 @@ body:
 
         **Issue 是公开的，所有人可见。** 请勿粘贴包含以下内容的日志或截图：
         节点地址、服务器 IP、账号邮箱、订阅令牌、密钥、UUID。
-        需要提供这类信息时，请发送至 support@blakcat.app 或 [@blakcat_support](https://t.me/blakcat_support)。
+        需要提供这类信息时，请通过 App 内在线客服或 support@blakcat.app 发送。
 
         **Issues are public.** Do not paste node addresses, server IPs, account
-        emails, tokens, keys or UUIDs. Send those to support@blakcat.app or
-        [@blakcat_support](https://t.me/blakcat_support) instead.
+        emails, tokens, keys or UUIDs. Send those through the in-app support chat
+        or to support@blakcat.app instead.
 
   - type: checkboxes
     id: preflight
